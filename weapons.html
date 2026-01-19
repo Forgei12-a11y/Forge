@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forge - Weapons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="nav-container">
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="armor.html" class="nav-btn">Armor</a>
+        <a href="weapons.html" class="nav-btn active">Weapons</a>
+        <a href="pickaxes.html" class="nav-btn">Pickaxes</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="section-header"><h2>Weapon Recipes</h2></div>
+    
+    <div class="info-box">
+        <strong>DPST</strong> = Average total damage per second including passive traits.<br>
+        <strong>Note:</strong> Gargantuan + Golem Heart is best with Lethality Armor. Without it, Gargantuan + Heavenite is better.
+    </div>
+
+    <!-- 1. STRAIGHT SWORDS -->
+    <div class="collapsible-container">
+        <button class="collapsible-header" onclick="toggleCollapse(this)">Straight Swords</button>
+        <div class="collapsible-content">
+            <table class="recipe-table weapon-table">
+                <thead>
+                    <tr>
+                        <th rowspan="2" style="width: 250px;">Recipe</th>
+                        <th colspan="3" class="weapon-name-header">Chaos</th>
+                        <th colspan="3" class="weapon-name-header">Candy Cane</th>
+                        <th colspan="3" class="weapon-name-header">Hell Slayer</th>
+                    </tr>
+                    <tr>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">4</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">2</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">375</td><td class="cell-center val-dps">500</td><td class="cell-center val-dpst">743.5</td>
+                        <td class="cell-center val-dmg">300</td><td class="cell-center val-dps">526.3</td><td class="cell-center val-dpst">782.6</td>
+                        <td class="cell-center val-dmg">405.2</td><td class="cell-center val-dps">540.2</td><td class="cell-center val-dpst">803.3</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">2</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">2</span><span class="item-name">Heavenite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">2</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">343.6</td><td class="cell-center val-dps">435</td><td class="cell-center val-dpst">710.2</td>
+                        <td class="cell-center val-dmg">274.9</td><td class="cell-center val-dps">482.3</td><td class="cell-center val-dpst">787.5</td>
+                        <td class="cell-center val-dmg">371.3</td><td class="cell-center val-dps">495.1</td><td class="cell-center val-dpst">808.3</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">4</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">2</span><span class="item-name">Heavenite</span></div></div></td>
+                        <td class="cell-center val-dmg">437.4</td><td class="cell-center val-dps">583.2</td><td class="cell-center val-dpst">771.3</td>
+                        <td class="cell-center val-dmg">349.9</td><td class="cell-center val-dps">613.9</td><td class="cell-center val-dpst">811.9</td>
+                        <td class="cell-center val-dmg">472.6</td><td class="cell-center val-dps">630.2</td><td class="cell-center val-dpst">833.4</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 4</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div></div></td>
+                        <td class="cell-center val-dmg">468.7</td><td class="cell-center val-dps">625</td><td class="cell-center val-dpst">753.1</td>
+                        <td class="cell-center val-dmg">375</td><td class="cell-center val-dps">657.8</td><td class="cell-center val-dpst">792.6</td>
+                        <td class="cell-center val-dmg">506.5</td><td class="cell-center val-dps">675.4</td><td class="cell-center val-dpst">813.9</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">2</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">2</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">2</span><span class="item-name">Voidstar</span></div></div></td>
+                        <td class="cell-center val-dmg">281.2</td><td class="cell-center val-dps">375</td><td class="cell-center val-dpst">677</td>
+                        <td class="cell-center val-dmg">225</td><td class="cell-center val-dps">394.7</td><td class="cell-center val-dpst">712.6</td>
+                        <td class="cell-center val-dmg">303.9</td><td class="cell-center val-dps">405.2</td><td class="cell-center val-dpst">731.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">2</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">2</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">2</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">266.8</td><td class="cell-center val-dps">355.7</td><td class="cell-center val-dpst">695.7</td>
+                        <td class="cell-center val-dmg">213.4</td><td class="cell-center val-dps">374.4</td><td class="cell-center val-dpst">732.3</td>
+                        <td class="cell-center val-dmg">288.2</td><td class="cell-center val-dps">384.3</td><td class="cell-center val-dpst">751.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">2</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">2</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">2</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">266.8</td><td class="cell-center val-dps">355.7</td><td class="cell-center val-dpst">658.7</td>
+                        <td class="cell-center val-dmg">213.4</td><td class="cell-center val-dps">374.4</td><td class="cell-center val-dpst">693.3</td>
+                        <td class="cell-center val-dmg">288.2</td><td class="cell-center val-dps">384.3</td><td class="cell-center val-dpst">711.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/2/26/Suryafal_Ore.png/64px-Suryafal_Ore.png"><span class="item-qty">2</span><span class="item-name">Suryafal</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">2</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">2</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">204.3</td><td class="cell-center val-dps">272.5</td><td class="cell-center val-dpst">440</td>
+                        <td class="cell-center val-dmg">163.5</td><td class="cell-center val-dps">286.8</td><td class="cell-center val-dpst">462</td>
+                        <td class="cell-center val-dmg">220.8</td><td class="cell-center val-dps">261.2</td><td class="cell-center val-dpst">474.8</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">2</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">2</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/b/ba/Crimsonite.png/64px-Crimsonite.png"><span class="item-qty">2</span><span class="item-name">Crimsonite</span></div></div></td>
+                        <td class="cell-center val-dmg">181.3</td><td class="cell-center val-dps">241.7</td><td class="cell-center val-dpst">347</td>
+                        <td class="cell-center val-dmg">145</td><td class="cell-center val-dps">254.4</td><td class="cell-center val-dpst">365</td>
+                        <td class="cell-center val-dmg">195.9</td><td class="cell-center val-dps">261.2</td><td class="cell-center val-dpst">374.9</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--early-game)">Early Game</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">4</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/f/f6/Snowite_Ore.png/64px-Snowite_Ore.png"><span class="item-qty">2</span><span class="item-name">Snowite</span></div></div></td>
+                        <td class="cell-center val-dmg">181.3</td><td class="cell-center val-dps">241.7</td><td class="cell-center val-dpst">278</td>
+                        <td class="cell-center val-dmg">145</td><td class="cell-center val-dps">254.4</td><td class="cell-center val-dpst">292.6</td>
+                        <td class="cell-center val-dmg">195.9</td><td class="cell-center val-dps">261.2</td><td class="cell-center val-dpst">300.4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 2. SPEARS -->
+    <div class="collapsible-container">
+        <button class="collapsible-header" onclick="toggleCollapse(this)">Spears</button>
+        <div class="collapsible-content">
+            <table class="recipe-table weapon-table">
+                <thead>
+                    <tr>
+                        <th rowspan="2" style="width: 250px;">Recipe</th>
+                        <th colspan="3" class="weapon-name-header">Trident</th>
+                        <th colspan="3" class="weapon-name-header">Angelic Spear</th>
+                    </tr>
+                    <tr>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">11</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">5</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">304.6</td><td class="cell-center val-dps">385.6</td><td class="cell-center val-dpst">573.4</td>
+                        <td class="cell-center val-dmg">396</td><td class="cell-center val-dps">542.5</td><td class="cell-center val-dpst">806.7</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">5</span><span class="item-name">Heavenite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">5</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">281.2</td><td class="cell-center val-dps">356</td><td class="cell-center val-dpst">581.2</td>
+                        <td class="cell-center val-dmg">365.6</td><td class="cell-center val-dps">500.8</td><td class="cell-center val-dpst">817.7</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">11</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">5</span><span class="item-name">Heavenite</span></div></div></td>
+                        <td class="cell-center val-dmg">351.6</td><td class="cell-center val-dps">445</td><td class="cell-center val-dpst">588.5</td>
+                        <td class="cell-center val-dmg">457</td><td class="cell-center val-dps">626.1</td><td class="cell-center val-dpst">828</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 4</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">16</span><span class="item-name">Gargantuan</span></div></div></td>
+                        <td class="cell-center val-dmg">375</td><td class="cell-center val-dps">474.6</td><td class="cell-center val-dpst">571.9</td>
+                        <td class="cell-center val-dmg">487.5</td><td class="cell-center val-dps">667.8</td><td class="cell-center val-dpst">804.7</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">5</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">5</span><span class="item-name">Voidstar</span></div></div></td>
+                        <td class="cell-center val-dmg">234.4</td><td class="cell-center val-dps">296.7</td><td class="cell-center val-dpst">535.7</td>
+                        <td class="cell-center val-dmg">304.7</td><td class="cell-center val-dps">417.5</td><td class="cell-center val-dpst">753.8</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">5</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">5</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">223.6</td><td class="cell-center val-dps">283</td><td class="cell-center val-dpst">553.5</td>
+                        <td class="cell-center val-dmg">290.7</td><td class="cell-center val-dps">398.2</td><td class="cell-center val-dpst">778.8</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">5</span><span class="item-name">Yeti Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">5</span><span class="item-name">Voidstar</span></div></div></td>
+                        <td class="cell-center val-dmg">223.6</td><td class="cell-center val-dps">283</td><td class="cell-center val-dpst">524.1</td>
+                        <td class="cell-center val-dmg">290.7</td><td class="cell-center val-dps">398.2</td><td class="cell-center val-dpst">737.4</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/2/26/Suryafal_Ore.png/64px-Suryafal_Ore.png"><span class="item-qty">6</span><span class="item-name">Suryafal</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">5</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">5</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">167.4</td><td class="cell-center val-dps">211.8</td><td class="cell-center val-dpst">342</td>
+                        <td class="cell-center val-dmg">217.6</td><td class="cell-center val-dps">298.1</td><td class="cell-center val-dpst">480.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">6</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">5</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/b/ba/Crimsonite.png/64px-Crimsonite.png"><span class="item-qty">5</span><span class="item-name">Crimsonite</span></div></div></td>
+                        <td class="cell-center val-dmg">145.8</td><td class="cell-center val-dps">184.5</td><td class="cell-center val-dpst">265</td>
+                        <td class="cell-center val-dmg">189.5</td><td class="cell-center val-dps">259.6</td><td class="cell-center val-dpst">373</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--early-game)">Early Game</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">11</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/f/f6/Snowite_Ore.png/64px-Snowite_Ore.png"><span class="item-qty">5</span><span class="item-name">Snowite</span></div></div></td>
+                        <td class="cell-center val-dmg">145.8</td><td class="cell-center val-dps">184.5</td><td class="cell-center val-dpst">212.2</td>
+                        <td class="cell-center val-dmg">189.5</td><td class="cell-center val-dps">259.6</td><td class="cell-center val-dpst">298.5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 3. GAUNTLETS -->
+    <div class="collapsible-container">
+        <button class="collapsible-header" onclick="toggleCollapse(this)">Gauntlets</button>
+        <div class="collapsible-content">
+            <table class="recipe-table weapon-table">
+                <thead>
+                    <tr>
+                        <th rowspan="2" style="width: 250px;">Recipe</th>
+                        <th colspan="3" class="weapon-name-header">Relevator</th>
+                        <th colspan="3" class="weapon-name-header">Ironhand</th>
+                        <th colspan="3" class="weapon-name-header">Savage Claws</th>
+                    </tr>
+                    <tr>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">3</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">384</td><td class="cell-center val-dps">462.6</td><td class="cell-center val-dpst">687.9</td>
+                        <td class="cell-center val-dmg">304</td><td class="cell-center val-dps">512.2</td><td class="cell-center val-dpst">761.6</td>
+                        <td class="cell-center val-dmg">320</td><td class="cell-center val-dps">542.3</td><td class="cell-center val-dpst">806.4</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">3</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">3</span><span class="item-name">Heavenite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">3</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">351.9</td><td class="cell-center val-dps">424</td><td class="cell-center val-dpst">692.3</td>
+                        <td class="cell-center val-dmg">278.6</td><td class="cell-center val-dps">472.2</td><td class="cell-center val-dpst">771</td>
+                        <td class="cell-center val-dmg">293.2</td><td class="cell-center val-dps">497</td><td class="cell-center val-dpst">811.5</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">6</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">3</span><span class="item-name">Heavenite</span></div></div></td>
+                        <td class="cell-center val-dmg">447.9</td><td class="cell-center val-dps">539.6</td><td class="cell-center val-dpst">713.6</td>
+                        <td class="cell-center val-dmg">354.6</td><td class="cell-center val-dps">601</td><td class="cell-center val-dpst">794.8</td>
+                        <td class="cell-center val-dmg">373.2</td><td class="cell-center val-dps">632.6</td><td class="cell-center val-dpst">836.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 4</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">9</span><span class="item-name">Gargantuan</span></div></div></td>
+                        <td class="cell-center val-dmg">480</td><td class="cell-center val-dps">578.3</td><td class="cell-center val-dpst">696.9</td>
+                        <td class="cell-center val-dmg">380</td><td class="cell-center val-dps">644</td><td class="cell-center val-dpst">776</td>
+                        <td class="cell-center val-dmg">400</td><td class="cell-center val-dps">677.9</td><td class="cell-center val-dpst">816.9</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">3</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">3</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">3</span><span class="item-name">Voidstar</span></div></div></td>
+                        <td class="cell-center val-dmg">288</td><td class="cell-center val-dps">346.9</td><td class="cell-center val-dpst">626.3</td>
+                        <td class="cell-center val-dmg">228</td><td class="cell-center val-dps">386.4</td><td class="cell-center val-dpst">697.6</td>
+                        <td class="cell-center val-dmg">240</td><td class="cell-center val-dps">406.7</td><td class="cell-center val-dpst">734.3</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">3</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">3</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">3</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">273.2</td><td class="cell-center val-dps">329.1</td><td class="cell-center val-dpst">643.7</td>
+                        <td class="cell-center val-dmg">216.2</td><td class="cell-center val-dps">366.6</td><td class="cell-center val-dpst">717</td>
+                        <td class="cell-center val-dmg">227.6</td><td class="cell-center val-dps">385.8</td><td class="cell-center val-dpst">754.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">3</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">3</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">3</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">273.2</td><td class="cell-center val-dps">329.1</td><td class="cell-center val-dpst">609.4</td>
+                        <td class="cell-center val-dmg">216.2</td><td class="cell-center val-dps">366.6</td><td class="cell-center val-dpst">678.9</td>
+                        <td class="cell-center val-dmg">227.6</td><td class="cell-center val-dps">385.8</td><td class="cell-center val-dpst">714.4</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/2/26/Suryafal_Ore.png/64px-Suryafal_Ore.png"><span class="item-qty">3</span><span class="item-name">Suryafal</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">3</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">3</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">209.2</td><td class="cell-center val-dps">252.1</td><td class="cell-center val-dpst">406.5</td>
+                        <td class="cell-center val-dmg">165.6</td><td class="cell-center val-dps">280.8</td><td class="cell-center val-dpst">452.6</td>
+                        <td class="cell-center val-dmg">174.4</td><td class="cell-center val-dps">295.5</td><td class="cell-center val-dpst">476.3</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">3</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">3</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/b/ba/Crimsonite.png/64px-Crimsonite.png"><span class="item-qty">3</span><span class="item-name">Crimsonite</span></div></div></td>
+                        <td class="cell-center val-dmg">185.6</td><td class="cell-center val-dps">223.6</td><td class="cell-center val-dpst">321.1</td>
+                        <td class="cell-center val-dmg">146.9</td><td class="cell-center val-dps">249.1</td><td class="cell-center val-dpst">357.3</td>
+                        <td class="cell-center val-dmg">154.7</td><td class="cell-center val-dps">262.2</td><td class="cell-center val-dpst">376.5</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--early-game)">Early Game</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">6</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/f/f6/Snowite_Ore.png/64px-Snowite_Ore.png"><span class="item-qty">3</span><span class="item-name">Snowite</span></div></div></td>
+                        <td class="cell-center val-dmg">185.6</td><td class="cell-center val-dps">223.6</td><td class="cell-center val-dpst">257.1</td>
+                        <td class="cell-center val-dmg">146.9</td><td class="cell-center val-dps">249.1</td><td class="cell-center val-dpst">286.5</td>
+                        <td class="cell-center val-dmg">154.7</td><td class="cell-center val-dps">262.2</td><td class="cell-center val-dpst">301.5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 4. COLOSSAL SWORDS -->
+    <div class="collapsible-container">
+        <button class="collapsible-header" onclick="toggleCollapse(this)">Colossal Swords</button>
+        <div class="collapsible-content">
+            <table class="recipe-table weapon-table">
+                <thead>
+                    <tr>
+                        <th rowspan="2" style="width: 250px;">Recipe</th>
+                        <th colspan="3" class="weapon-name-header">Dragon Slayer</th>
+                    </tr>
+                    <tr>
+                        <th class="stat-header">DMG</th><th class="stat-header">DPS</th><th class="stat-header">DPST</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">28</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">12</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">902</td><td class="cell-center val-dps">601.3</td><td class="cell-center val-dpst">894.1</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">16</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">12</span><span class="item-name">Heavenite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">12</span><span class="item-name">Golem Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">836</td><td class="cell-center val-dps">557.3</td><td class="cell-center val-dpst">909.9</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 3</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">28</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/62/Heavenite.png/64px-Heavenite.png"><span class="item-qty">12</span><span class="item-name">Heavenite</span></div></div></td>
+                        <td class="cell-center val-dmg">1037.9</td><td class="cell-center val-dps">691.9</td><td class="cell-center val-dpst">915</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--end-game)">End Game 4</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">40</span><span class="item-name">Gargantuan</span></div></div></td>
+                        <td class="cell-center val-dmg">1100</td><td class="cell-center val-dps">733.3</td><td class="cell-center val-dpst">883.6</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">16</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">12</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">12</span><span class="item-name">Voidstar</span></div></div></td>
+                        <td class="cell-center val-dmg">704</td><td class="cell-center val-dps">469.3</td><td class="cell-center val-dpst">847.3</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--late-game)">Late Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/34/Gargantuan_Ore.png/64px-Gargantuan_Ore.png"><span class="item-qty">16</span><span class="item-name">Gargantuan</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/c/cd/Golem_Heart.png/64px-Golem_Heart.png"><span class="item-qty">12</span><span class="item-name">Golem Heart</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">12</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">673.6</td><td class="cell-center val-dps">449</td><td class="cell-center val-dpst">878.2</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 1</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/2/26/Suryafal_Ore.png/64px-Suryafal_Ore.png"><span class="item-qty">16</span><span class="item-name">Suryafal</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">12</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/8/8f/Yeti_Heart.png/64px-Yeti_Heart.png"><span class="item-qty">12</span><span class="item-name">Yeti Heart</span></div></div></td>
+                        <td class="cell-center val-dmg">497.6</td><td class="cell-center val-dps">441.7</td><td class="cell-center val-dpst">817.9</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--mid-game)">Mid Game 2</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">16</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/3/32/Voidstar_Ore.png/64px-Voidstar_Ore.png"><span class="item-qty">12</span><span class="item-name">Voidstar</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/b/ba/Crimsonite.png/64px-Crimsonite.png"><span class="item-qty">12</span><span class="item-name">Crimsonite</span></div></div></td>
+                        <td class="cell-center val-dmg">429</td><td class="cell-center val-dps">286</td><td class="cell-center val-dpst">410.4</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tier-tag" style="background:var(--early-game)">Early Game</span><div class="recipe-items"><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/6/6a/Iceite.png/64px-Iceite.png"><span class="item-qty">28</span><span class="item-name">Iceite</span></div><div class="item-stack"><img src="https://static.wikitide.net/theforgewiki/thumb/f/f6/Snowite_Ore.png/64px-Snowite_Ore.png"><span class="item-qty">12</span><span class="item-name">Snowite</span></div></div></td>
+                        <td class="cell-center val-dmg">286</td><td class="cell-center val-dps">329</td><td class="cell-center val-dpst">265</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleCollapse(btn) {
+        btn.classList.toggle("active");
+        var content = btn.nextElementSibling;
+        if (content.style.display === "block") {
+            content.style.display = "none";
+        } else {
+            content.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>

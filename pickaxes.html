@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forge - Pickaxes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="nav-container">
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="armor.html" class="nav-btn">Armor</a>
+        <a href="weapons.html" class="nav-btn">Weapons</a>
+        <a href="pickaxes.html" class="nav-btn active">Pickaxes</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="section-header">
+        <img src="https://static.wikitide.net/theforgewiki/4/45/Dragon_Head_Pickaxe.png" alt="Pickaxe Icon" class="section-icon">
+        <h2>Pickaxe Rune Optimization</h2>
+    </div>
+
+    <div class="info-box">
+        <strong>Optimized for Drops Per Hour.</strong> Rune setups are shown as <span style="color:var(--stat-dmg)">Power</span> : <span style="color:var(--stat-dps)">Speed</span> : <span style="color:var(--stat-dpst)">Luck</span>.<br>
+        Values are calculated assuming max buffs (Potions, Totems, Gamepasses).
+    </div>
+
+    <!-- Dwarf Race -->
+    <div class="set-card" style="border-top: 4px solid #8e44ad;">
+        <div class="set-header">
+            <div class="set-title">Dwarf Race <span class="set-badge" style="background:#8e44ad">Best</span></div>
+            <div class="multiplier-tag">Base Power: 103.5% Bonus</div>
+        </div>
+        <table class="recipe-table">
+            <thead><tr><th>Runes (P:S:L)</th><th>Focus</th><th>Stats</th><th>Efficiency</th></tr></thead>
+            <tbody>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">4</span><span class="rune-s">0</span><span class="rune-l">0</span></div></td>
+                    <td style="color:var(--stat-dmg)">Pure Power</td>
+                    <td>1322 Dmg | 1.07s Swing</td>
+                    <td><span class="efficiency-score">0.0257 /hr</span></td>
+                </tr>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">3</span><span class="rune-s">1</span><span class="rune-l">0</span></div></td>
+                    <td style="color:var(--stat-dmg)">Power Hybrid</td>
+                    <td>1215 Dmg | 0.99s Swing</td>
+                    <td><span class="efficiency-score">0.0257 /hr</span></td>
+                </tr>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">0</span><span class="rune-s">3</span><span class="rune-l">1</span></div></td>
+                    <td style="color:var(--stat-dps)">Speed Focus</td>
+                    <td>893 Dmg | 0.85s Swing</td>
+                    <td><span class="efficiency-score">0.0236 /hr</span></td>
+                </tr>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">0</span><span class="rune-s">0</span><span class="rune-l">4</span></div></td>
+                    <td style="color:var(--stat-dpst)">Pure Luck</td>
+                    <td>893 Dmg | 206% Luck</td>
+                    <td><span class="efficiency-score">0.0223 /hr</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Other Races -->
+    <div class="set-card" style="border-top: 4px solid #95a5a6;">
+        <div class="set-header">
+            <div class="set-title">Other Races</div>
+            <div class="multiplier-tag">Standard Rates</div>
+        </div>
+        <table class="recipe-table">
+            <thead><tr><th>Runes (P:S:L)</th><th>Focus</th><th>Stats</th><th>Efficiency</th></tr></thead>
+            <tbody>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">4</span><span class="rune-s">0</span><span class="rune-l">0</span></div></td>
+                    <td style="color:var(--stat-dmg)">Pure Power</td>
+                    <td>1105 Dmg | 1.07s Swing</td>
+                    <td><span class="efficiency-score">0.0243 /hr</span></td>
+                </tr>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">3</span><span class="rune-s">1</span><span class="rune-l">0</span></div></td>
+                    <td style="color:var(--stat-dmg)">Power Hybrid</td>
+                    <td>1007 Dmg | 0.99s Swing</td>
+                    <td><span class="efficiency-score">0.0241 /hr</span></td>
+                </tr>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">1</span><span class="rune-s">3</span><span class="rune-l">0</span></div></td>
+                    <td style="color:var(--stat-dps)">Speed Focus</td>
+                    <td>715 Dmg | 0.85s Swing</td>
+                    <td><span class="efficiency-score">0.0213 /hr</span></td>
+                </tr>
+                <tr>
+                    <td><div class="rune-grid"><span class="rune-p">1</span><span class="rune-s">0</span><span class="rune-l">3</span></div></td>
+                    <td style="color:var(--stat-dpst)">Luck Focus</td>
+                    <td>715 Dmg | 220% Luck</td>
+                    <td><span class="efficiency-score">0.0213 /hr</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
