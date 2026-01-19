@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forge - Ultimate Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hub-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .hub-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 40px 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #fff;
+            transition: transform 0.2s, border-color 0.2s, background-color 0.2s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .hub-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            background-color: #222;
+        }
+        .hub-icon {
+            width: 96px;
+            height: 96px;
+            object-fit: contain;
+            margin-bottom: 20px;
+            display: block;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.5));
+        }
+        .hub-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        .hub-desc {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="nav-container">
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-btn active">Home</a>
+        <a href="armor.html" class="nav-btn">Armor</a>
+        <a href="weapons.html" class="nav-btn">Weapons</a>
+        <a href="pickaxes.html" class="nav-btn">Pickaxes</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div style="text-align: center; margin-top: 50px;">
+        <h1 style="font-size: 3rem; margin-bottom: 10px; color: var(--accent);">THE FORGE</h1>
+        <p style="font-size: 1.2rem; color: #fff;">Ultimate Crafting & Stat Guide</p>
+    </div>
+
+    <div class="hub-grid">
+        <!-- Armor Card -->
+        <a href="armor.html" class="hub-card">
+            <img src="https://static.wikia.nocookie.net/forge-roblox/images/c/cc/DKhelmet.png/revision/latest/scale-to-width-down/160?cb=20251210125802" alt="Armor Icon" class="hub-icon">
+            <div class="hub-title">Armor Recipes</div>
+            <div class="hub-desc">Optimized sets for End Game, Late Game, and more.</div>
+        </a>
+
+        <!-- Weapons Card -->
+        <a href="weapons.html" class="hub-card">
+            <img src="https://static.wikitide.net/theforgewiki/thumb/1/14/Weapons.webp/95px-Weapons.webp.png" alt="Weapons Icon" class="hub-icon">
+            <div class="hub-title">Weapon Recipes</div>
+            <div class="hub-desc">Detailed damage stats, DPS, and DPST for all weapon types.</div>
+        </a>
+
+        <!-- Pickaxe Card -->
+        <a href="pickaxes.html" class="hub-card">
+            <img src="https://static.wikitide.net/theforgewiki/a/aa/Heavenly_Pickaxe.png" alt="Pickaxe Icon" class="hub-icon">
+            <div class="hub-title">Pickaxe Runes</div>
+            <div class="hub-desc">Optimal runes for Dragon Head Pickaxe.</div>
+        </a>
+    </div>
+
+    <div class="footer">
+        Credits: @chocopie31, @zach.0811, @dr.s.moller | Data Source: The Forge Official Wiki & Spreadsheets
+    </div>
+</div>
+
+</body>
+</html>
